@@ -2,7 +2,7 @@ worker_processes auto;
 events {}
 stream {
     upstream backend {
-        server 4732.534.43:80;
+        server 167.233.19.167:80;
     }
     server {
         listen 8080;
